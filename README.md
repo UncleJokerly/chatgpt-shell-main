@@ -6,6 +6,22 @@
 
 > **先确认这一条**：本壳不配置任何代理，ChatGPT 能不能打开完全取决于**这台机器的网络栈**。详见下文「网络前提」。
 
+## 下载
+
+最新版本见 [GitHub Releases](https://github.com/UncleJokerly/chatgpt-shell-main/releases/tag/v0.1.0)：
+
+| 文件 | 大小 | MD5 | 说明 |
+| --- | --- | --- | --- |
+| [`chatgpt-shell_0.1.0_x64-setup.exe`](https://github.com/UncleJokerly/chatgpt-shell-main/releases/download/v0.1.0/chatgpt-shell_0.1.0_x64-setup.exe) | 1.16 MiB | `4f7e172a45a2ad7db61d6e92b058bf9f` | NSIS 安装包，装到 `%LOCALAPPDATA%\chatgpt-shell`，免管理员权限 |
+| [`chatgpt-shell_0.1.0_windows_x64_portable.zip`](https://github.com/UncleJokerly/chatgpt-shell-main/releases/download/v0.1.0/chatgpt-shell_0.1.0_windows_x64_portable.zip) | 1.39 MiB | `958a7db484660e2753997e0d2fa11522` | 免安装绿色版，解压双击即用（换键只能改代码重编，没有安装目录概念，也不写自启） |
+
+两者都要求目标机器装有 WebView2 Runtime（Win10/11 随 Edge 自带），且本机网络能到达 `chatgpt.com`（见「网络前提」）。未做代码签名，首次运行 SmartScreen 会弹警告，点「仍要运行」即可。
+
+访问 GitHub 不便时，走 Gitee 的 `binaries` 孤儿分支直链（与 Release 附件是同一份文件，MD5 同上）：
+
+- 安装包：<https://gitee.com/UncleJokerly/chatgpt-shell-main/raw/binaries/chatgpt-shell_0.1.0_x64-setup.exe>
+- 绿色版 zip：<https://gitee.com/UncleJokerly/chatgpt-shell-main/raw/binaries/chatgpt-shell_0.1.0_windows_x64_portable.zip>
+
 ## 与 doubao-shell / deepseek-shell 的差异
 
 | 项目 | deepseek-shell | doubao-shell | chatgpt-shell |
