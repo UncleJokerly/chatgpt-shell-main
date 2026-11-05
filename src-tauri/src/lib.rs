@@ -10,8 +10,8 @@ use tauri_plugin_global_shortcut::{Code, Modifiers, ShortcutState};
 const AUTOSTART_FLAG: &str = "autostart.flag";
 
 /// 快捷键与托盘菜单文案的唯一来源，改键只改这两行。
-/// Alt+X 而不是 Alt+G：本机 doubao-shell 已占用 Alt+D，两壳要共存；
-/// Alt+X 在浏览器 / 资源管理器 / Office 里基本没有默认行为，抢占面最小。
+/// Alt+X 而不是更顺手的 Alt+G：本机 deepseek-shell 占 Alt+Space、doubao-shell 占 Alt+D，
+/// 三壳要共存；Alt+X 在浏览器 / 资源管理器 / Office 里基本没有默认行为，抢占面最小。
 const SHORTCUT: &str = "alt+x";
 const SHORTCUT_LABEL: &str = "Alt+X";
 
