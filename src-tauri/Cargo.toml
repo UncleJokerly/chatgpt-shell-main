@@ -1,0 +1,35 @@
+[package]
+name = "chatgpt-shell"
+version = "0.1.0"
+description = "A lightweight ChatGPT desktop shell built with Tauri"
+authors = ["chatgpt-shell"]
+edition = "2021"
+
+# See more keys at https://tauri.app/reference/config/
+
+[lib]
+# The `_lib` suffix avoids clashing with the binary name on Windows,
+# see https://github.com/rust-lang/cargo/issues/8519
+name = "chatgpt_shell_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri-plugin-global-shortcut = "2"
+# 版本必须与 npm 侧 @tauri-apps/plugin-autostart 的 major/minor 对齐，
+# 否则 `tauri build` 前置检查直接报 "Found version mismatched Tauri packages" 退出。
+# 写 "2.0.0-rc.1" 虽然 cargo 会解析到 2.7.0，但检查读的是 Cargo.toml 字面量。
+tauri-plugin-autostart = { version = "2.7.0" }
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = "s"
+strip = true
+panic = "abort"

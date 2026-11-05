@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 打包产物与 Release 附件暂存目录
+release-artifacts/
+
+# 本地验证用的截图与抠图标产物（scripts/capture-window.ps1 等生成）
+capture_*.png
+capture*.png
+final_*.png
+exe-icon-check*.png
