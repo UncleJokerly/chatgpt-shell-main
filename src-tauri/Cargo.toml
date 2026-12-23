@@ -1,6 +1,6 @@
 [package]
 name = "chatgpt-shell"
-version = "0.1.0"
+version = "0.1.1"
 description = "A lightweight ChatGPT desktop shell built with Tauri"
 authors = ["chatgpt-shell"]
 edition = "2021"

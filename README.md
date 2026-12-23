@@ -8,7 +8,9 @@
 
 ## 下载
 
-最新版本见 [GitHub Releases](https://github.com/UncleJokerly/chatgpt-shell-main/releases/tag/v0.1.0)：
+Windows x64 安装包 `v0.1.1` 支持在窄窗显示 ChatGPT 原生「思考」按钮。[GitHub Releases](https://github.com/UncleJokerly/chatgpt-shell-main/releases/tag/v0.1.1) · [Gitee 下载](https://gitee.com/UncleJokerly/chatgpt-shell-main/raw/binaries/chatgpt-shell_0.1.1_x64-setup.exe)
+
+### v0.1.0 历史下载
 
 | 文件 | 大小 | MD5 | 说明 |
 | --- | --- | --- | --- |
@@ -86,7 +88,7 @@ npm run icon             # = tauri icon assets/icon-source.png，换图标后重
 `npm run build:exe` 的产物：
 
 ```
-src-tauri/target/release/bundle/nsis/chatgpt-shell_0.1.0_x64-setup.exe   ← 安装包
+src-tauri/target/release/bundle/nsis/chatgpt-shell_0.1.1_x64-setup.exe   ← 安装包
 src-tauri/target/release/chatgpt-shell.exe                                ← 免安装绿色版
 ```
 

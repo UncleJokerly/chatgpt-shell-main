@@ -1,7 +1,7 @@
 // ChatGPT 桌面壳的全部运行时逻辑都在这里：托盘、Alt+X 全局快捷键、关窗收托盘、开机自启。
 use tauri::menu::MenuBuilder;
 use tauri::tray::{MouseButton, MouseButtonState, TrayIconBuilder, TrayIconEvent};
-use tauri::{AppHandle, Manager, WindowEvent};
+use tauri::{AppHandle, Manager, WebviewWindowBuilder, WindowEvent};
 use tauri_plugin_autostart::ManagerExt;
 use tauri_plugin_global_shortcut::{Code, Modifiers, ShortcutState};
 
@@ -80,6 +80,17 @@ pub fn run() {
             None,
         ))
         .setup(|app| {
+            let window_config = app
+                .config()
+                .app
+                .windows
+                .iter()
+                .find(|window| window.label == "main")
+                .ok_or("missing main window configuration")?;
+            WebviewWindowBuilder::from_config(app, window_config)?
+                .initialization_script(include_str!("thinking-toggle.js"))
+                .build()?;
+
             let handle = app.handle().clone();
 
             apply_installer_autostart_flag(&handle);
